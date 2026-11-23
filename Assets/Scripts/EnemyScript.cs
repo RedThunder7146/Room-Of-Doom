@@ -9,6 +9,7 @@ public class EnemyScript : MonoBehaviour
     public Rigidbody2D rb;
     StateMachine sm;
     public Animator animator;
+    public Transform target;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
