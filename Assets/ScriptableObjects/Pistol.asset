@@ -9,11 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8905fa3fa6691ae45b95d733bb7a08e1, type: 3}
-  m_Name: FormerHuman
-  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
-  name: FormerHuman
-  health: 20
-  damMin: 3
-  damMax: 15
-  speed: 1
+  m_Script: {fileID: 11500000, guid: a7ce3cb219fcbac41940d8d2add27c86, type: 3}
+  m_Name: Pistol
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponSO
+  name: Pistol
+  minDam: 5
+  maxDam: 15
+  rpm: 150

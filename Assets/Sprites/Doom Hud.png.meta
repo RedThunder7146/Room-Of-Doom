@@ -39,7 +39,7 @@ TextureImporter:
     mipBias: 0
     wrapU: 1
     wrapV: 1
-    wrapW: 0
+    wrapW: 1
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -165,10 +165,10 @@ TextureImporter:
       name: Doom Hud_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 667
-        height: 512
+        x: 10
+        y: 35
+        width: 644
+        height: 439
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -187,10 +187,10 @@ TextureImporter:
       name: Doom Hud_1
       rect:
         serializedVersion: 2
-        x: 667
-        y: 0
-        width: 823
-        height: 512
+        x: 680
+        y: 45
+        width: 791
+        height: 425
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -209,10 +209,10 @@ TextureImporter:
       name: Doom Hud_3
       rect:
         serializedVersion: 2
-        x: 1491
-        y: 0
-        width: 564
-        height: 512
+        x: 1539
+        y: 37
+        width: 505
+        height: 436
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -231,10 +231,10 @@ TextureImporter:
       name: Doom Hud_4
       rect:
         serializedVersion: 2
-        x: 2061
-        y: 0
-        width: 784
-        height: 512
+        x: 2070
+        y: 36
+        width: 768
+        height: 437
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -253,10 +253,10 @@ TextureImporter:
       name: Doom Hud_6
       rect:
         serializedVersion: 2
-        x: 2845
-        y: 0
-        width: 739
-        height: 512
+        x: 2852
+        y: 33
+        width: 643
+        height: 440
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
