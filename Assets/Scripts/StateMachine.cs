@@ -9,6 +9,8 @@ public class StateMachine
     public State currentState, lastState;
 
     //declare all states here
+    public EnemyMoveState enemyMoveState;
+    public EnemyAttackState enemyAttackState;
 
 
 

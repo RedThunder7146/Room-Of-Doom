@@ -7,9 +7,13 @@ public class EnemyMoveState : State
 
     public float speed;
     public Transform target;
+    float timer = 0;
+    float rng;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Start()
     {
+        rng = Random.Range(0, 5);
+
         if (enemy.target == null)
         {
 
@@ -23,6 +27,13 @@ public class EnemyMoveState : State
     // Update is called once per frame
     public override void Update()
     {
+
+        timer += Time.deltaTime;
+
+        if (timer > rng)
+        {
+            sm.ChangeState(sm.enemyAttackState);
+        }
         enemy.transform.LookAt(enemy.target);
 
 
