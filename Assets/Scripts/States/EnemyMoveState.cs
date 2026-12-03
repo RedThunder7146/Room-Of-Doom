@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class EnemyMoveState : State
@@ -5,15 +6,18 @@ public class EnemyMoveState : State
 
     public EnemyMoveState(EnemyScript enemy, StateMachine sm) : base(enemy, sm) {}
 
-    public float speed;
-    public Transform target;
+    
+
     float timer = 0;
     float rng;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public void Start()
+    public override void Enter()
     {
-        rng = Random.Range(0, 5);
 
+        timer = 0;
+        enemy.animator.SetBool("IsAttacking", false);
+        rng = Random.Range(1, 2.5f);
+        Debug.Log(rng);
         if (enemy.target == null)
         {
 
@@ -30,7 +34,7 @@ public class EnemyMoveState : State
 
         timer += Time.deltaTime;
 
-        if (timer > rng)
+        if (timer > rng || enemy.triggered == true) 
         {
             sm.ChangeState(sm.enemyAttackState);
         }
@@ -39,7 +43,16 @@ public class EnemyMoveState : State
 
         float distance = Vector3.Distance(enemy.transform.position, enemy.target.position);
 
-        enemy.transform.position += enemy.transform.forward * speed * Time.deltaTime;
+        enemy.transform.position += enemy.transform.forward * enemy.enemySO.speed * Time.deltaTime;
 
+    }
+
+    public override void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Trigger"))
+        {
+            enemy.triggered = true;
+            Debug.Log("Triggered");
+        }
     }
 }

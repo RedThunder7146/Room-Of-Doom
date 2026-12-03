@@ -3,6 +3,7 @@
 // It defines the common methods and fields that all other states inherit
 // You can include methods that you want to allow other states to use here
 
+using Unity.VisualScripting;
 using UnityEngine;
 
 public abstract class State
@@ -26,9 +27,10 @@ public abstract class State
     public virtual void Update() { }
     public virtual void FixedUpdate() { }
     public virtual void Exit() { }
-    public virtual void OnCollisionEnter2D(Collision2D collision) { }
-    public virtual void OnTriggerEnter2D(Collider2D collision) { }
-    public virtual void OnTriggerExit2D(Collider2D collision) { }
+    public virtual void OnCollisionEnter(Collision collision) { }
+    public virtual void OnTriggerEnter(Collider collision) { }
+    public virtual void OnTriggerExit(Collider collision) { }
+
     
     
 

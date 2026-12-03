@@ -7,14 +7,27 @@ public class EnemyAttackState : State
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public override void Enter()
     {
-        
+        enemy.animator.SetBool("IsAttacking", true);
     }
 
     // Update is called once per frame
-    void Update()
+    public override void Update()
     {
-        
+        if (enemy.myAction == EnemyScript.AnimationActions.Attack)
+        {
+
+        }
+
+
+
+
+        if (enemy.myAction == EnemyScript.AnimationActions.stopAttack)
+        {
+            Debug.Log("AttackStopped");
+
+            sm.ChangeState(sm.enemyMoveState);
+        }
     }
 }

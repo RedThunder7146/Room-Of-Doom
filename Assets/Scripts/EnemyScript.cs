@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using static EnemyScript;
@@ -9,11 +10,24 @@ public class EnemyScript : MonoBehaviour
     StateMachine sm;
     public Animator animator;
     public Transform target;
+    public TextMeshProUGUI health;
+    public EnemySO enemySO;
+    public bool triggered = false;
+
+
+    public enum AnimationActions
+    {
+        Walk,
+        Attack,
+        stopAttack
+    }
+    public AnimationActions myAction;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
         sm = new StateMachine(this); //"this" means - pass a reference of this script (player script) to the statemachine
+        sm.Init(sm.enemyMoveState);
         sr = GetComponent<SpriteRenderer>();
         //rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
@@ -36,17 +50,24 @@ public class EnemyScript : MonoBehaviour
     }
 
     //add your additional collision handling here
-    void OnCollisionEnter2D(Collision2D collision)
+    void OnCollisionEnter(Collision collision)
     {
-        sm.currentState.OnCollisionEnter2D(collision);
+        sm.currentState.OnCollisionEnter(collision);
     }
-    void OnTriggerEnter2D(Collider2D collision)
+    void OnTriggerEnter(Collider collision)
     {
-        sm.currentState.OnTriggerEnter2D(collision);
+        sm.currentState.OnTriggerEnter(collision);
     }
-    void OnTriggerExit2D(Collider2D collision)
+    void OnTriggerExit(Collider collision)
     {
-        sm.currentState.OnTriggerExit2D(collision);
+        sm.currentState.OnTriggerExit(collision);
     }
-    
+
+    public void OnAnimationEvent(AnimationActions _myAction)
+    {
+        myAction = _myAction;
+    }
+
+
+
 }

@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 
@@ -17,7 +18,8 @@ public class StateMachine
     //constructor
     public StateMachine( EnemyScript enemy )
     {
-        //initialise all states here
+        enemyMoveState = new EnemyMoveState(enemy, this);
+        enemyAttackState = new EnemyAttackState(enemy, this);
 
 
     }
@@ -47,5 +49,8 @@ public class StateMachine
     {
         currentState.FixedUpdate();
     }
+
+
+    
 
 }
