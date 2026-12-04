@@ -1,3 +1,4 @@
+using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.EnhancedTouch;
@@ -7,12 +8,14 @@ public class ShootScript : MonoBehaviour
 {
     public Animator gunAnimator;
     public InputAction attack;
-    public GameObject[] enemyColliders;
+    public Collider[] enemyColliders;
     public Transform raycastSpawner;
     public LayerMask objectLayerMask;
+    public WeaponSO weapon;
+    public EnemySO enemySO;
 
 
-
+    int rng;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -32,7 +35,7 @@ public class ShootScript : MonoBehaviour
 
         if (attack.triggered)
         {
-
+            rng = Random.Range(weapon.minDam, weapon.maxDam);
 
             foreach (var enemy in enemyColliders)
             {

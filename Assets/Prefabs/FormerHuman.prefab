@@ -12,11 +12,11 @@ GameObject:
   - component: {fileID: 6605030075598996575}
   - component: {fileID: 5893706448663760486}
   - component: {fileID: 7352927675560186657}
-  - component: {fileID: 8367493609084503169}
   - component: {fileID: 8442367181137472487}
+  - component: {fileID: 498139696165146814}
   m_Layer: 3
   m_Name: FormerHuman
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -109,7 +109,7 @@ Animator:
   m_Controller: {fileID: 9100000, guid: 3d8a21023dcaefe46b0232a0fa543caf, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
-  m_ApplyRootMotion: 1
+  m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 0
@@ -133,21 +133,16 @@ MonoBehaviour:
   sr: {fileID: 6605030075598996575}
   animator: {fileID: 5893706448663760486}
   target: {fileID: 0}
---- !u!114 &8367493609084503169
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7954140215092701656}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56b9da8fd7ac1cf4ba5e9eb90a1f1b2b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyMove
-  speed: 1
-  target: {fileID: 0}
-  minDist: 5184
+  health: {fileID: 0}
+  enemySO: {fileID: 11400000, guid: cc775579dee4e0a4299c8f3cb23af111, type: 2}
+  triggered: 0
+  healthCount: 100
+  face1: {fileID: 0}
+  face2: {fileID: 0}
+  face3: {fileID: 0}
+  face4: {fileID: 0}
+  face5: {fileID: 0}
+  myAction: 0
 --- !u!65 &8442367181137472487
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -163,9 +158,36 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 3.952171, y: 4.98, z: 0.2}
   m_Center: {x: 0, y: 2.49, z: 0}
+--- !u!54 &498139696165146814
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7954140215092701656}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0

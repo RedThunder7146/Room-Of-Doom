@@ -13,7 +13,17 @@ public class EnemyScript : MonoBehaviour
     public TextMeshProUGUI health;
     public EnemySO enemySO;
     public bool triggered = false;
+    public int healthCount = 100;
 
+
+    public PlayerSO player;
+    public GameObject face1;
+    public GameObject face2;
+    public GameObject face3;
+    public GameObject face4;
+    public GameObject face5;
+
+    public int healthNum = 20;
 
     public enum AnimationActions
     {
@@ -31,6 +41,8 @@ public class EnemyScript : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
         //rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+
+        player.health = 100;
 
     }
 
