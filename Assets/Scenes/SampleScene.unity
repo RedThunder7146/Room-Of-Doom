@@ -379,7 +379,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -687,6 +687,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 660018116}
+  animator: {fileID: 315307909}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1046,6 +1047,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 460920057}
+  animator: {fileID: 466556378}
 --- !u!1 &563493945
 GameObject:
   m_ObjectHideFlags: 0
@@ -1139,7 +1141,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1307,7 +1309,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1769,6 +1771,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 1296764618}
+  animator: {fileID: 715083125}
 --- !u!1 &730769970
 GameObject:
   m_ObjectHideFlags: 0
@@ -1921,6 +1924,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 1117183774}
+  animator: {fileID: 730769977}
 --- !u!1 &746826818
 GameObject:
   m_ObjectHideFlags: 0
@@ -2073,6 +2077,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 169578493}
+  animator: {fileID: 746826819}
 --- !u!1 &785357551
 GameObject:
   m_ObjectHideFlags: 0
@@ -2567,6 +2572,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 1107209226}
+  animator: {fileID: 1041913164}
 --- !u!1 &1058005591
 GameObject:
   m_ObjectHideFlags: 0
@@ -2885,6 +2891,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 696098091}
+  animator: {fileID: 1173716553}
 --- !u!1 &1231624824
 GameObject:
   m_ObjectHideFlags: 0
@@ -3446,6 +3453,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   myAction: 0
   enemies: {fileID: 70253921}
+  animator: {fileID: 1349740084}
 --- !u!1 &1402220317
 GameObject:
   m_ObjectHideFlags: 0
@@ -3652,7 +3660,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3838,9 +3846,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 52cf3ce4f35586d4b89c8cb0ff93a772, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShootScript
-  gunAnimator: {fileID: 0}
+  gunAnimator: {fileID: 1654844264}
   attack:
-    m_Name: 
+    m_Name: Attack
     m_Type: 0
     m_ExpectedControlType: 
     m_Id: 1ba5d66d-c53a-40f2-b25a-11b3b4f738b5
@@ -3848,13 +3856,14 @@ MonoBehaviour:
     m_Interactions: 
     m_SingletonActionBindings: []
     m_Flags: 0
-  enemyColliders: []
-  raycastSpawner: {fileID: 0}
+  raycastSpawner: {fileID: 1978973625}
   objectLayerMask:
     serializedVersion: 2
-    m_Bits: 0
-  weapon: {fileID: 0}
-  enemySO: {fileID: 0}
+    m_Bits: 8
+  weapon: {fileID: 11400000, guid: fddfe78f163779d4b84af28eaebd6b8c, type: 2}
+  enemySO: {fileID: 11400000, guid: cc775579dee4e0a4299c8f3cb23af111, type: 2}
+  player: {fileID: 11400000, guid: 5c2148e5789d8b848b63f75c8966530c, type: 2}
+  myAction: 0
 --- !u!1 &1846724667
 GameObject:
   m_ObjectHideFlags: 0
@@ -4004,7 +4013,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4097,7 +4106,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4464,7 +4473,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4557,7 +4566,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 119.9
+      value: 553.3
       objectReference: {fileID: 0}
     - target: {fileID: 1554798966568133140, guid: f8a7e1cb7b569de4fb8970b9940e5da6, type: 3}
       propertyPath: m_LocalRotation.w

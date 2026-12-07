@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ce46bfabdc6dbb4ebacf297392fc82c, type: 3}
   m_Name: Player
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSO
-  health: -162
+  health: -589

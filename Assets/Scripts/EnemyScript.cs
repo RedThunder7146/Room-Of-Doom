@@ -42,7 +42,7 @@ public class EnemyScript : MonoBehaviour
         //rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
 
-        player.health = 100;
+        triggered = false;
 
     }
 
