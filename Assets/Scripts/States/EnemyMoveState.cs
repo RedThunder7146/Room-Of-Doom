@@ -17,7 +17,7 @@ public class EnemyMoveState : State
         timer = 0;
         enemy.animator.SetBool("IsAttacking", false);
         rng = Random.Range(1, 2.5f);
-        Debug.Log(rng);
+
         if (enemy.target == null)
         {
 
@@ -45,6 +45,13 @@ public class EnemyMoveState : State
 
         enemy.transform.position += enemy.transform.forward * enemy.enemySO.speed * Time.deltaTime;
 
+        if (enemy.healthNum <= 0)
+        {
+            sm.ChangeState(sm.enemyDeathState);
+        }
+
+
+
     }
 
     public override void OnTriggerEnter(Collider other)
@@ -52,7 +59,7 @@ public class EnemyMoveState : State
         if (other.gameObject.CompareTag("Trigger"))
         {
             enemy.triggered = true;
-            Debug.Log("Triggered");
+
         }
     }
 }

@@ -12,6 +12,7 @@ public class StateMachine
     //declare all states here
     public EnemyMoveState enemyMoveState;
     public EnemyAttackState enemyAttackState;
+    public EnemyDeathState enemyDeathState;
 
 
 
@@ -20,6 +21,7 @@ public class StateMachine
     {
         enemyMoveState = new EnemyMoveState(enemy, this);
         enemyAttackState = new EnemyAttackState(enemy, this);
+        enemyDeathState = new EnemyDeathState(enemy, this);
 
 
     }

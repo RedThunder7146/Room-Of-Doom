@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -14,6 +15,7 @@ public class EnemyScript : MonoBehaviour
     public EnemySO enemySO;
     public bool triggered = false;
     public int healthCount = 100;
+    EnemyClass enemyClass;
 
 
     public PlayerSO player;
@@ -23,13 +25,14 @@ public class EnemyScript : MonoBehaviour
     public GameObject face4;
     public GameObject face5;
 
-    public int healthNum = 20;
+    public int healthNum;
 
     public enum AnimationActions
     {
         Walk,
         Attack,
-        stopAttack
+        stopAttack,
+        Death
     }
     public AnimationActions myAction;
 
@@ -41,6 +44,8 @@ public class EnemyScript : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
         //rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        healthNum = 20;
+        
 
         triggered = false;
 

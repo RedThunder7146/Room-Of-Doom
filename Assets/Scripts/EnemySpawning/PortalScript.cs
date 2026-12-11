@@ -75,10 +75,8 @@ public class PortalScript : MonoBehaviour
             enemies.SetActive(true);
             spawnTimer = 0;
             spawnRng = Random.Range(10,20);
-            ShootScript.enemyList.Add(enemies);
 
-            enemies.AddComponent<EnemyScript>();
-            
+            ShootScript.enemyList.Add(enemies);
         }
     }
 

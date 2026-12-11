@@ -18,7 +18,6 @@ public class EnemyAttackState : State
     {
         enemy.animator.SetBool("IsAttacking", true);
         rng = Random.Range(3, 15);
-        Debug.Log(rng);
         timer = 0;
     }
 
@@ -89,9 +88,14 @@ public class EnemyAttackState : State
 
         if (enemy.myAction == EnemyScript.AnimationActions.stopAttack)
         {
-            Debug.Log("AttackStopped");
+
 
             sm.ChangeState(sm.enemyMoveState);
+        }
+
+        if(enemy.healthNum <= 0)
+        {
+            sm.ChangeState(sm.enemyDeathState);
         }
     }
 

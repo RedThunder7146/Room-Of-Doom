@@ -13,6 +13,7 @@ public class ShootScript : MonoBehaviour
     public WeaponSO weapon;
     public EnemySO enemySO;
     public PlayerSO player;
+    
     static public List<GameObject> enemyList = new();
 
     int rng;
@@ -43,16 +44,30 @@ public class ShootScript : MonoBehaviour
 
             gunAnimator.SetBool("IsShot", true);
 
+            
+
+
 
             if (Physics.Raycast(raycastSpawner.position, raycastSpawner.forward, out RaycastHit raycasthit, float.PositiveInfinity, objectLayerMask))
             {
-                Debug.Log("Hit!!!");
+                if(raycasthit.transform.TryGetComponent(out EnemyScript script))
+                {
+                    script.healthNum -= rng;
+                }
             }
             else
             {
                 Debug.Log("Not Hit!!!");
             }
-            
+
+        }
+
+
+
+
+        if (myAction == AnimationActions.Shoot)
+        {
+            gunAnimator.SetBool("IsShot", false);
         }
     }
     public void OnAnimationEvent(AnimationActions _myAction)
